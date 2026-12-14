@@ -29,6 +29,3 @@ def rightRotate(head, k):
     slow.next = None
     head = nxt
     return head
-
-    
-        
